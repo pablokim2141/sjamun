@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SJamun — Example Website</title>
+    <meta name="description" content="A simple, responsive example website with dark mode and a contact form." />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="SJamun — Example Website" />
+    <meta property="og:description" content="A simple, responsive example website with dark mode and a contact form." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/logo.png" />
+
+    <link rel="icon" href="/logo.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Home">
+          <img src="./logo.png" width="36" height="36" alt="SJamun logo" />
+          <span class="brand-name">SJamun</span>
+        </a>
+        <nav id="primaryNav" class="primary-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button id="themeToggle" class="icon-button" aria-label="Toggle dark mode">
+            <span class="icon theme-icon" aria-hidden="true"></span>
+          </button>
+          <button id="navToggle" class="icon-button nav-toggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation">
+            <span class="hamburger" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="home" class="site-main">
+      <section class="hero" aria-label="Hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1>Build something beautiful</h1>
+            <p>Create modern, responsive sites with clean, accessible HTML, CSS, and JS.</p>
+            <div class="actions">
+              <a class="button primary" href="#contact">Get started</a>
+              <a class="button" href="#gallery">View gallery</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container grid two-col">
+          <div class="about-media">
+            <img src="./harry.png" alt="Illustration" loading="lazy" />
+          </div>
+          <div class="about-content">
+            <h2>About this example</h2>
+            <p>This example demonstrates a simple, fast-loading layout with a sticky header, responsive grid, dark mode, smooth scrolling, and a client-side contact form.</p>
+            <ul class="feature-list">
+              <li>Responsive layout and accessible semantics</li>
+              <li>Dark mode with local preference</li>
+              <li>Mobile navigation drawer</li>
+              <li>Lightweight, no frameworks</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section gallery" aria-label="Gallery">
+        <div class="container">
+          <h2>Gallery</h2>
+          <div class="grid three-col cards">
+            <figure class="card">
+              <img src="./hero.JPG" alt="Scenic image" loading="lazy" />
+              <figcaption>Hero background</figcaption>
+            </figure>
+            <figure class="card">
+              <img src="./harry.png" alt="Character" loading="lazy" />
+              <figcaption>Character art</figcaption>
+            </figure>
+            <figure class="card">
+              <img src="./hero.JPG" alt="Landscape" loading="lazy" />
+              <figcaption>Landscape</figcaption>
+            </figure>
+            <figure class="card">
+              <img src="./harry.png" alt="Mascot" loading="lazy" />
+              <figcaption>Mascot</figcaption>
+            </figure>
+            <figure class="card">
+              <img src="./hero.JPG" alt="Abstract" loading="lazy" />
+              <figcaption>Abstract</figcaption>
+            </figure>
+            <figure class="card">
+              <img src="./harry.png" alt="Avatar" loading="lazy" />
+              <figcaption>Avatar</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container grid two-col">
+          <div>
+            <h2>Contact</h2>
+            <p>Questions or feedback? Send a quick message below.</p>
+            <ul class="contact-points">
+              <li>Email: <a href="mailto:hello@example.com">hello@example.com</a></li>
+              <li>Twitter: <a href="https://x.com" target="_blank" rel="noopener">@example</a></li>
+            </ul>
+          </div>
+          <form id="contactForm" class="card form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required placeholder="Jane Doe" />
+              <small class="error" data-for="name"></small>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="jane@example.com" />
+              <small class="error" data-for="email"></small>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required placeholder="What's up?"></textarea>
+              <small class="error" data-for="message"></small>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="button primary">Send</button>
+              <div id="formStatus" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="./logo.png" width="28" height="28" alt="SJamun logo" />
+          <span>SJamun</span>
+        </div>
+        <small>© <span id="year"></span> SJamun. All rights reserved.</small>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
